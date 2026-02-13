@@ -1,7 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+:root{
+    --softblue: hsl(215, 51%, 70%);
+    --cyan400: hsl(178, 100%, 50%);
+    --verydarkbluemain: hsl(217, 54%, 11%);
+    --verydarkbluecard: hsl(216, 50%, 16%);
+    --verydarkblueline: hsl(215, 32%, 27%);
+    --white: hsl(0, 0%, 100%);
+}
 
+body {
+    font-family: "Outfit", sans-serif;
+    background-color: var(--verydarkbluemain);
+    font-size: 18px;
+}
 
+.main-container {
+    border: solid 1px var(--white);
+    width: 330px;
+    height: 546px;
+    margin: 60px auto;
+    border-radius: 16px;
+    padding: 26px;
+}
+
+.image {
+    background-image: url(../images/image-equilibrium.jpg);
+    background-size: cover;
+    width: 280px;
+    height: 280px;
+    border-radius: 8px;
+    margin-bottom: 26px;
+}
+
+h1 {
+    color: var(--white);
+    font-size: 1.3em;
+    margin-bottom: 18px;
+}
 
 .attribution {
     font-size: 11px;
