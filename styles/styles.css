@@ -61,6 +61,45 @@ h1 {
     margin-bottom: 18px;
 }
 
+.description {
+    font-size: 0.9em;
+    color: var(--softblue);
+    margin-bottom: 1.25rem;
+    font-weight: 300;
+}
+
+.details-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.25rem;
+    font-weight: 300;
+}
+
+.value{
+    color: var(--cyan);
+}
+
+.time{
+    color: var(--softblue);
+}
+
+.line{
+    border-top: 1px solid var(--softblue);
+}
+
+.creator-container{
+    display: flex;
+}
+
+.photo{
+    background-image: url(../images/image-avatar.png);
+    width: 36px;
+    height: 36px;
+    background-size: cover;
+    border: 1px solid var(--white);
+    border-radius: 50%;
+}
+
 .attribution {
     font-size: 11px;
     text-align: center;
@@ -69,3 +108,4 @@ h1 {
 .attribution a {
     color: hsl(228, 45%, 44%);
 }
+
