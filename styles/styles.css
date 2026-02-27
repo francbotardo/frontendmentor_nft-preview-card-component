@@ -28,6 +28,7 @@ body {
     margin: 60px auto;
     border-radius: 16px;
     padding: 26px;
+    background-color: var(--verydarkbluecard);
 }
 
 .image {
@@ -89,6 +90,22 @@ h1 {
 
 .creator-container{
     display: flex;
+    align-items: center;
+    margin-top: 10px;      
+}
+
+.creator{
+    color: var(--softblue);
+    font-size: 0.9em;
+}
+
+.title{
+    color: var(--white);
+}
+
+.title:hover{
+    color: var(--cyan);
+    cursor: pointer;
 }
 
 .photo{
