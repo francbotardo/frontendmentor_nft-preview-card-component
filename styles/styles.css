@@ -22,9 +22,8 @@ body {
 }
 
 .main-container {
-    border: solid 1px var(--white);
     width: 330px;
-    height: 546px;
+    height: 580px;
     margin: 60px auto;
     border-radius: 16px;
     padding: 26px;
@@ -32,6 +31,7 @@ body {
 }
 
 .image {
+    margin: 0 auto;
     background-image: url(../images/image-equilibrium.jpg);
     background-size: cover;
     width: 280px;
@@ -86,6 +86,7 @@ h1 {
 
 .line{
     border-top: 1px solid var(--softblue);
+    margin-bottom: 20px;
 }
 
 .creator-container{
@@ -97,6 +98,7 @@ h1 {
 .creator{
     color: var(--softblue);
     font-size: 0.9em;
+    margin-left: 20px;
 }
 
 .title{
